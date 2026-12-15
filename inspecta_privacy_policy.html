@@ -47,7 +47,7 @@
 <header>
   <div>
     <h1>Inspecta Privacy Policy</h1>
-    <p>Effective 18 November 2026</p>
+    <p>Effective 24 November 2026</p>
   </div>
 </header>
 <main>
@@ -81,6 +81,8 @@
   </ul>
   <p>We do not receive or see any of this. If you uninstall Inspecta, Android deletes it, so please make a backup first.</p>
   <p>When you share a PDF report, Inspecta hands it to the app you choose, such as WhatsApp or email. What happens next is up to that app and the person you send it to. Reports can contain the names, addresses, photos and signatures you added, so please share them only with people who should see them.</p>
+  <h3>Location (optional)</h3>
+  <p>Inspecta only uses your phone's location when you ask for it: when you tap "Use my location" to fill in an address, and, with Inspecta Pro, to record when and where each camera photo was taken so it can be printed under the photo in your report. After you allow it, the address on a new property, site or food inspection may fill in by itself. Inspecta never uses your location in the background. The place is saved only with that inspection on your phone. To turn an exact position into a street name, Android's address lookup sends the coordinates to Google, which returns the address; we do not receive them. You can refuse or remove the location permission at any time in your phone's settings and type addresses yourself.</p>
   <h3>Reading text from photos</h3>
   <p>The camera's text reading (for example for number plates, serial numbers or meter readings) uses Google ML Kit, which runs on your phone. The photo is not sent to us or to Google for this.</p>
 </section>
@@ -96,7 +98,7 @@
 
 <section>
   <h2>AI photo reading (optional)</h2>
-  <p>AI photo reading only runs when you tap its button on a photo. It sends that photo, made smaller first, and the question being asked (such as "describe the defect") over an encrypted connection to Inspecta's server, run on Google Firebase, and from there to OpenAI, which reads it and sends the result back to your phone. Neither our server nor we keep the photo or the result. OpenAI processes it under its terms for business use of its API, which state that this information is not used to train its models by default and may be kept for a limited time to prevent abuse.</p>
+  <p>AI photo reading only runs when you tap its button on a photo. It sends that photo, made smaller first, and the question being asked (such as "describe the defect") over an encrypted connection to Inspecta's server, run on Cloudflare, and from there to OpenAI, which reads it and sends the result back to your phone. Neither our server nor we keep the photo or the result. OpenAI processes it under its terms for business use of its API, which state that this information is not used to train its models by default and may be kept for a limited time to prevent abuse.</p>
   <p>AI photo reading uses credits. To keep your credit balance safe across phones, you sign in with Google before using it. Our server stores your Google account ID, your credit balance and when credits were added or used. It does not store your photos.</p>
   <p>Please do not photograph information you are not allowed to share with a service provider.</p>
 </section>
@@ -117,6 +119,7 @@
   <ul>
     <li><strong>Internet:</strong> for Google Drive backups, AI photo reading, ads and checking Pro. Inspections, photos, signatures and reports all work without the internet.</li>
     <li><strong>Camera:</strong> to take inspection photos and read text from them. Photos are saved only in Inspecta.</li>
+    <li><strong>Location (precise and approximate):</strong> only when you tap "Use my location", and for the time and place on Pro camera photos, as described above. Never in the background.</li>
     <li><strong>Photos:</strong> Inspecta uses Android's photo picker, so it only receives the photos you choose.</li>
     <li><strong>Billing:</strong> to buy Pro and AI credits through Google Play.</li>
     <li><strong>Advertising ID:</strong> used by Google AdMob, as described above.</li>
@@ -125,7 +128,7 @@
 
 <section>
   <h2>Sharing and selling</h2>
-  <p>We do not sell personal information. The only services that receive information from Inspecta are the ones named in this policy: Google (Drive backups you choose, Firebase, AdMob and Play billing), OpenAI (only when you use AI photo reading) and RevenueCat (Pro). Some of these services process information outside South Africa, under their own safeguards. We may disclose information if the law requires it.</p>
+  <p>We do not sell personal information. The only services that receive information from Inspecta are the ones named in this policy: Google (Drive backups you choose, Google sign-in for AI credits, AdMob and Play billing), Cloudflare (hosts Inspecta's AI server), OpenAI (only when you use AI photo reading) and RevenueCat (Pro). Some of these services process information outside South Africa, under their own safeguards. We may disclose information if the law requires it.</p>
 </section>
 
 <section>
